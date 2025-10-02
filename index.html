@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live View Page</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/7a46feac65.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header>
+        <!-- logo and navbar -->
+        <div id="logoandnavbar">
+          <!-- logo -->
+          <div class="logo">
+            <div class="square1"></div>
+            <div class="square2"></div>
+            <p>Topic</p>
+          </div>
+          <!-- navbar -->
+          <ul id="nav-links" class="navbar">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#browsetopics" class="nav-link">BROWSE TOPICS</a></li>
+            <li><a href="#howdoesitwork" class="nav-link">HOW IT WORKS</a></li>
+            <li><a href="#faqs" class="nav-link">FAQS</a></li>
+            <li><a href="#contact" class="nav-link">CONTACT</a></li>
+            <li><a href="#" class="nav-link">PAGES</a></li>
+          </ul>
+        </div>
+        <!-- login and side-navbar -->
+        <div class="login">
+          <!-- login profile -->
+          <button class="profile" id="profile">
+            <img id="profileimg" src="assets\images\profile1.png" />
+          </button>
+          <!-- side hamburger navbar -->
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Home section-->
+      <section class="home" id="home">
+        <!-- about -->
+        <div class="about">
+          <p class="title">Discover. Learn. Enjoy</p>
+          <p class="subtitle">platform for creatives around the world</p>
+
+          <div class="searchbar">
+            <div class="searchbaricon">
+              <img src="assets\images\search (1).png" />
+            </div>
+            <input
+              type="text"
+              class="input"
+              placeholder="Design, Code, Marketing, Finance ..."
+            />
+            <button class="searchbtn">Search</button>
+          </div>
+        </div>
+        <!-- topics -->
+        <div class="topics" id="topics">
+          <div class="topic1">
+            <div class="title">
+              <h1>Web Design</h1>
+              <div class="rate">14</div>
+            </div>
+            <div class="subtitle">
+              When you search for free CSS templates, you will notice that
+              TemplateMo is one of the best websites.
+            </div>
+            <div class="image">
+              <img id="topic1image" src="assets\images\web-design.png" />
+            </div>
+          </div>
+          <div class="topic2">
+            <div class="title">
+              <h1>Finance</h1>
+              <div class="rate">25</div>
+            </div>
+            <div class="subtitle">
+              Topic Listing Template includes homepage, listing page, detail
+              page, and contact page. You can feel free to edit and adapt for
+              your CMS requirements.
+            </div>
+            <button class="learnbtn">Learn More</button>
+            <footer>
+              <div>
+                <div class="share">
+                  <p>Share:</p>
+                  <button class="social">
+                    <img src="assets\images\twitter.png" />
+                  </button>
+                  <button class="social">
+                    <img src="assets\images\facebook.png" />
+                  </button>
+                  <button class="social">
+                    <img src="assets\images\pinterest-logo.png" />
+                  </button>
+                </div>
+              </div>
+              <button class="bookmark">
+                <img id="bookmark" src="assets\images\bookmark1.png" />
+              </button>
+            </footer>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="bg-standard-color"></div>
+
+    <!-- Browse Topics section -->
+    <section class="browsetopics" id="browsetopics">
+      <p class="maintitle">Browse Topics</p>
+      <ul class="subtitle">
+        <li><button class="bt-link active" name="design">Design</button></li>
+        <li><button class="bt-link" name="marketing">Marketing</button></li>
+        <li><button class="bt-link" name="finance">Finance</button></li>
+        <li><button class="bt-link" name="music">Music</button></li>
+        <li><button class="bt-link" name="education">Education</button></li>
+      </ul>
+      <div class="b-topics" id="b-topics">
+        <div class="division" id="division">
+          <div class="first" id="one"></div>
+          <div class="second" id="two"></div>
+          <div class="third" id="three"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How does it work ? -->
+    <section class="howdoesitwork" id="howdoesitwork">
+      <p class="title">How does it work ?</p>
+      <!-- Side Icons and explanation -->
+      <div class="sideiconsandexplanation">
+        <div class="sideicons">
+          <div class="sub-sideicons">
+            <div class="sideicon" id="sideicon1">
+              <div class="sideiconimg" id="sideiconimg1">
+                <img src="assets\images\search (2).png" />
+              </div>
+            </div>
+            <div class="steel" id="steel1"></div>
+          </div>
+          <div class="sub-sideicons">
+            <div class="sideicon" id="sideicon2">
+              <div class="sideiconimg" id="sideiconimg2">
+                <img src="assets\images\bookmark1.png" />
+              </div>
+            </div>
+            <div class="steel" id="steel2"></div>
+          </div>
+          <div class="sub-sideicons">
+            <div class="sideicon" id="sideicon3">
+              <div class="sideiconimg" id="sideiconimg3">
+                <img src="assets\images\open-book.png" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="explanation">
+          <div class="firstex">
+            <div class="title">Search your favourite topic</div>
+            <div class="subtitle">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Reiciendis, cumque magnam? Sequi, cupiditate quibusdam alias illum
+              sed esse ad dignissimos libero sunt, quisquam numquam aliquam?
+              Voluptas, accusamus omnis?
+            </div>
+          </div>
+          <div class="secondex">
+            <div class="title">Bookmark & Keep it for yourself</div>
+            <div class="subtitle">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sint
+              animi necessitatibus aperiam repudiandae nam omnis est vel quo,
+              nihil repellat quia velit error modi earum similique odit labore.
+              Doloremque, repudiandae?
+            </div>
+          </div>
+          <div class="thirdex">
+            <div class="title">Read & Enjoy</div>
+            <div class="subtitle">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi
+              vero quisquam, rem assumenda similique voluptas distinctio, iste
+              est hic eveniet debitis ut ducimus beatae id? Quam culpa deleniti
+              officiis autem?
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer>
+        <p>Want to learn more?</p>
+        <a href="#">Check Out Youtube</a>
+      </footer>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="faqs" id="faqs">
+      <div class="title">
+        <p>Frequently Asked Questions</p>
+      </div>
+
+      <div class="subtitle">
+        <!-- image -->
+        <img src="assets\images\faq_graphic.jpg" width="400px" height="400px" />
+        <!-- questions and answers -->
+        <div class="all">
+          <div class="information">
+            <div class="question">
+              <p>What is Topic Listing?</p>
+              <span><img src="assets\images\down-arrow.png" /></span>
+            </div>
+            <p class="answer">
+              Topic Listing is free Bootstrap 5 CSS template. You are not
+              allowed to redistribute this template on any other template
+              collection website without our permission. Please contact
+              TemplateMo for more detail. Thank you.
+            </p>
+          </div>
+          <div class="information">
+            <div class="question">
+              <p>How to find a topic?</p>
+              <span><img src="assets\images\down-arrow.png" /></span>
+            </div>
+            <p class="answer">
+              You can search on Google with keywords such as templatemo
+              portfolio, templatemo one-page layouts, photography, digital
+              marketing, etc.
+            </p>
+          </div>
+          <div class="information">
+            <div class="question">
+              <p>Does it need to paid?</p>
+              <span><img src="assets\images\down-arrow.png" /></span>
+            </div>
+            <p class="answer">
+              You can modify any of this with custom CSS or overriding our
+              default variables. It's also worth noting that just about any HTML
+              can go within the .accordion-body, though the transition does
+              limit overflow.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="maintitle">Get in touch</div>
+      <div class="content">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5336.072997853791!2d-122.421004!3d37.804386!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858127459fabad%3A0x808ba520e5e9edb7!2sFrancisco%20Park!5e1!3m2!1sen!2sth!4v1752331495264!5m2!1sen!2sth"
+          width="60%"
+          height="250"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <div class="offices">
+          <div class="office">
+            <h1 class="title">Head office</h1>
+            <div class="subtitle">
+              <p>Bay St &, Larkin St, San Francisco, CA 94109, United States</p>
+              <hr />
+              <span>Phone</span>
+              <button>305-240-9671</button>
+              <br />
+              <span>Email</span>
+              <button>info@compans.com</button>
+            </div>
+          </div>
+          <div class="office">
+            <h1 class="title">Head office</h1>
+            <div class="subtitle">
+              <p>Burj Park, Downtown Dubai, United Arab Emirates</p>
+              <hr />
+              <span>Phone</span>
+              <button>110-220-3400</button>
+              <br />
+              <span>Email</span>
+              <button>info@company.com</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- final -->
+    <footer class="tail">
+      <div class="logo">
+        <div class="square1"></div>
+        <div class="square2"></div>
+        <p>Topic</p>
+      </div>
+      <div class="resourses">
+        <h2 class="title">Resources</h2>
+        <ul class="resourselinkes">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#howdoesitwork">HOW IT WORKS</a></li>
+          <li><a href="#faqs">FAQS</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </div>
+      <div class="information">
+        <h2 class="title">Information</h2>
+        <button>305-240-9671</button>
+        <br />
+        <button>info@compans.com</button>
+      </div>
+      <div class="language">
+        <select class="languageselection">
+          <option value="en" selected hidden>English</option>
+          <option value="thai">Thai</option>
+          <option value="mai">Myanmar</option>
+          <option value="ar">Arabic</option>
+        </select>
+        <p>Copyright © 2048 Topic Listing Center. All rights reserved.</p>
+        <p class="design">Design:</p>
+        <a href="https://templatemo.com/" target="_blank">TemplateMo</a>
+      </div>
+    </footer>
+    <div class="shapescolor">
+      <div class="triangle-color"></div>
+      <div class="long-color"></div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live View Page</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/7a46feac65.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header>
+        <div id="logoandnavbar">
+          <!-- logo -->
+          <div class="logo">
+            <div class="square1"></div>
+            <div class="square2"></div>
+            <p>Topic</p>
+          </div>
+          <!-- navbar links -->
+          <div class="nav-links">
+            <ul id="nav-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">BROWSE TOPICS</a></li>
+              <li><a href="#">HOW IT WORKS</a></li>
+              <li><a href="#">FAQS</a></li>
+              <li><a href="#">CONTACT</a></li>
+              <li><a href="#">PAGES</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- login -->
+        <div class="login">
+          <button class="profile" id="profile">
+            <img id="profileimg" src="assets\images\profile1.png" />
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- content -->
+      <div class="content">
+        <!-- about -->
+        <div class="about">
+          <p class="title">Discover. Learn. Enjoy</p>
+          <p class="subtitle">platform for creatives around the world</p>
+
+          <div class="searchbar">
+            <div class="searchicon">
+              <i class="fa-solid fa-magnifying-glass fa-xl"></i>
+            </div>
+            <input
+              type="text"
+              class="input"
+              placeholder="Design, Code, Marketing, Finance ..."
+            />
+            <button class="searchbtn">Search</button>
+          </div>
+        </div>
+        <!-- topics -->
+        <div class="topics">
+          <div class="topic1">
+            <div class="title">
+              <h2>Web Design</h2>
+              <div class="rate">14</div>
+            </div>
+            <div class="subtitle">
+              When you search for free CSS templates, you will notice that
+              TemplateMo is one of the best websites.
+            </div>
+            <div class="image">
+              <img id="topic1image" src="assets\images\web-design.png" />
+            </div>
+          </div>
+          <div class="topic2">
+            <div class="title">
+              <h2>Finance</h2>
+              <div class="rate">25</div>
+            </div>
+            <div class="subtitle">
+              Topic Listing Template includes homepage, listing page, detail
+              page, and contact page. You can feel free to edit and adapt for
+              your CMS requirements.
+            </div>
+            <button class="learnbtn">Learn More</button>
+
+            <footer>
+              <div>
+                <div class="share">
+                  <p>Share:</p>
+                  <button class="social">
+                    <img src="assets\images\twitter.png" />
+                  </button>
+                  <button class="social">
+                    <img src="assets\images\facebook.png" />
+                  </button>
+                  <button class="social">
+                    <img src="assets\images\pinterest-logo.png" />
+                  </button>
+                </div>
+              </div>
+              <button class="bookmark">
+                <img
+                  class="bookmark"
+                  id="bookmark"
+                  src="assets\images\bookmark1.png"
+                />
+              </button>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-standard-color"></div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
